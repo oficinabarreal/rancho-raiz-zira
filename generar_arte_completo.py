@@ -48,7 +48,7 @@ def _cargar_env():
 
 _cargar_env()
 TELEGRAM_TOKEN = os.environ.get("CRM_TG_TOKEN", "")
-TELEGRAM_CHAT_ID = os.environ.get("CRM_TG_CHAT_ID", "123456789")
+TELEGRAM_CHAT_ID = os.environ.get("CRM_TG_CHAT_ID", "")
 
 def tg_send_photo(path: str, caption: str) -> bool:
     p = Path(path)

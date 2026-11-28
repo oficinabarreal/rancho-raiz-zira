@@ -185,7 +185,7 @@ def elegir_reel_interactivo(reels: List[Dict[str, Any]]) -> Optional[str]:
 
 # ── Telegram (API directa, sin conflicto con bot polling) ────────────
 
-CHAT_ID_PUBLICIDAD = "123456789"
+CHAT_ID_PUBLICIDAD = os.environ.get("CRM_TG_CHAT_ID", "")
 
 
 def _cargar_env():

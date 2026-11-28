@@ -1,7 +1,18 @@
-import json, urllib.parse
+import json, os, sys, urllib.parse
 from pathlib import Path
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from google_auth_oauthlib.flow import InstalledAppFlow
+
+def _require_env(name: str) -> str:
+    """Leé un valor de entorno. Nunca hardcodear secretos en este archivo."""
+    value = os.environ.get(name, "").strip()
+    if not value:
+        sys.exit(
+            f"Falta la variable de entorno {name}. "
+            f"Definila en .env (gitignored) o exportala antes de correr el script. "
+            f"Ver CREDENCIALES.example.md"
+        )
+    return value
 
 SCOPES = [
     'https://www.googleapis.com/auth/gmail.modify',
@@ -13,11 +24,11 @@ SCOPES = [
 
 CLIENT_CONFIG = {
     'web': {
-        'client_id': '***REMOVED***',
-        'project_id': '***REMOVED***',
+        'client_id': _require_env('GOOGLE_CLIENT_ID'),
+        'project_id': os.environ.get('GOOGLE_PROJECT_ID', ''),
         'auth_uri': 'https://accounts.google.com/o/oauth2/auth',
         'token_uri': 'https://oauth2.googleapis.com/token',
-        'client_secret': '***REMOVED***',
+        'client_secret': _require_env('GOOGLE_CLIENT_SECRET'),
         'redirect_uris': ['http://localhost:8080']
     }
 }

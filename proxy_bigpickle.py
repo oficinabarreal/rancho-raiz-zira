@@ -12,10 +12,12 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.request import Request, urlopen
 from urllib.error import URLError
 
-OPENCODE_API_KEY = os.environ.get(
-    "OPENCODE_API_KEY",
-    "***REMOVED***",
-)
+OPENCODE_API_KEY = os.environ.get("OPENCODE_API_KEY", "").strip()
+if not OPENCODE_API_KEY:
+    raise SystemExit(
+        "Falta OPENCODE_API_KEY. Exportala o definelá en .env — "
+        "no se permite un valor por defecto hardcodeado. Ver CREDENCIALES.example.md"
+    )
 OPENCODE_BASE = "https://opencode.ai/zen/v1"
 MODEL = "opencode/big-pickle"
 PORT = int(os.environ.get("PROXY_PORT", "4000"))

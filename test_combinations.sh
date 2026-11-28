@@ -7,12 +7,21 @@ PASS=0; FAIL=0; R=()
 ok()  { ((PASS++)); R+=("✅ $1"); echo "  ✅ $1"; }
 nok() { ((FAIL++)); R+=("❌ $1 — $2"); echo "  ❌ $1"; }
 
+OPencode_key() {
+  local k="${OPENCODE_API_KEY:-}"
+  if [ -z "$k" ]; then
+    echo "❌ Falta OPENCODE_API_KEY (exportala o cargá .env)" >&2
+    exit 1
+  fi
+  printf '%s' "$k"
+}
+
 test_api() {
   local model=$1 label=$2
   local f=/data/data/com.termux/files/usr/tmp/opencode/tc.json
   curl -s --max-time 20 -w "\n%{http_code}" "https://opencode.ai/zen/v1/chat/completions" \
     -H "Content-Type: application/json" \
-    -H "Authorization: Bearer ***REMOVED***" \
+    -H "Authorization: Bearer $(OPencode_key)" \
     -d "{\"model\":\"$model\",\"messages\":[{\"role\":\"user\",\"content\":\"Say hello in one word\"}],\"max_tokens\":200}" > "$f" 2>/dev/null
   local code=$(tail -1 "$f")
   local c=$(grep -o '"content":"[^"]*"' "$f" | head -1 | cut -d'"' -f4)

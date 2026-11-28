@@ -86,3 +86,10 @@ sim-guiada.txt
 
 # Demo
 factura_demo.txt
+
+# ── PII de terceros — JAMÁS subir ───────────────────────────────────
+team/chats/
+*.vcf
+simulaciones/chats/.webhook_url
+CREDENCIALES.md
+*.google_token.json

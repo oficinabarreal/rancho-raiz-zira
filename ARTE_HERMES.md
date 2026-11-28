@@ -1152,13 +1152,13 @@ es realista y bien estructurado.
 | Servicio | Token/ID | Estado |
 |----------|----------|--------|
 | Google OAuth | Proyecto `***REMOVED***`, Client ID y Secret documentados | ✅ |
-| WhatsApp Cloud API | Token en .env, Phone ID `***REMOVED***` | ⚠️ EXPIRED |
-| Instagram Graph API | Token en .env, User ID `***REMOVED***` | ✅ Vivo |
+| WhatsApp Cloud API | Token en .env, Phone ID en `.env` (`CRM_WHATSAPP_PHONE_ID`) | ⚠️ EXPIRED |
+| Instagram Graph API | Token en .env, User ID en `.env` (`CRM_INSTAGRAM_USER_ID`) | ✅ Vivo |
 | Kommo (CRM) | Subdomain + Token en .env | ✅ Configurado |
-| Telegram | CRM_TG_TOKEN en .env, Chat ID `123456789` | ✅ |
+| Telegram | CRM_TG_TOKEN en .env, Chat ID en `.env` (`CRM_TG_CHAT_ID`) | ✅ |
 | Hermes config | `~/.hermes/config.yaml` | ✅ |
 | OpenClaw config | `~/.openclaw/` completo (gateway, modelos, auth) | ✅ |
-| OpenCode Zen | API key `sk-Acd...Ow3p` | ✅ |
+| OpenCode Zen | API key en `.env` (`OPENCODE_API_KEY`) | ✅ |
 
 **⚠️ CONTEXTO_CONFIG.md contiene API keys en texto plano** (líneas 122, 371-374).
 El propio archivo dice "NO hacer commit ni compartir" pero es un riesgo latente.

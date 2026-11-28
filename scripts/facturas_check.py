@@ -21,7 +21,7 @@ from crm.facturas.models import FacturaProgramada, Pago
 
 
 TELEGRAM_TOKEN = os.environ.get("CRM_TG_TOKEN", "")
-TELEGRAM_CHAT_ID = os.environ.get("CRM_TG_CHAT_ID", "123456789")
+TELEGRAM_CHAT_ID = os.environ.get("CRM_TG_CHAT_ID", "")
 
 
 def enviar_telegram(mensaje: str) -> bool:

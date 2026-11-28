@@ -21,11 +21,11 @@ def gw(action: str, payload: dict) -> dict:
 
 def narrar(texto: str):
     print(texto)
-    gw("telegram.send_message", {"chat_id": os.environ.get("CRM_TG_CHAT_ID", "123456789"), "text": texto})
+    gw("telegram.send_message", {"chat_id": os.environ.get("CRM_TG_CHAT_ID", ""), "text": texto})
     time.sleep(DELAY)
 
 def sep():
-    gw("telegram.send_message", {"chat_id": os.environ.get("CRM_TG_CHAT_ID", "123456789"), "text": "─" * 40})
+    gw("telegram.send_message", {"chat_id": os.environ.get("CRM_TG_CHAT_ID", ""), "text": "─" * 40})
 
 def run_simulation():
     print("=" * 60)
@@ -35,7 +35,7 @@ def run_simulation():
     print()
 
     username = os.environ.get("CRM_TG_CHAT_ID", "equipo")
-    chat_id = os.environ.get("CRM_TG_CHAT_ID", "123456789")
+    chat_id = os.environ.get("CRM_TG_CHAT_ID", "")
 
     sep()
 

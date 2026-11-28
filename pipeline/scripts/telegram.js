@@ -8,8 +8,12 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const PROJECT_ROOT = join(__dirname, '..');
 
-const TOKEN = '***REMOVED***';
-const CHAT_ID = '123456789';
+const TOKEN = process.env.CRM_TG_TOKEN || process.env.TELEGRAM_BOT_TOKEN || '';
+const CHAT_ID = process.env.CRM_TG_CHAT_ID || process.env.TELEGRAM_CHAT_ID || '';
+if (!TOKEN) {
+  console.error('Falta CRM_TG_TOKEN (o TELEGRAM_BOT_TOKEN) en el entorno. Ver CREDENCIALES.example.md');
+  process.exit(1);
+}
 const API_BASE = `https://api.telegram.org/bot${TOKEN}`;
 
 export async function sendVideo(videoPath, caption = '') {

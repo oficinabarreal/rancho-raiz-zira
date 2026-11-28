@@ -60,7 +60,7 @@ Cualquier cambio que hagan en el Google Sheets se refleja automáticamente en el
 | 🏷️ **Promociones** | Ofertas especiales |
 | ⚙️ **Config** | Teléfono, dirección, WhatsApp |
 
-**Contraseña del admin:** `rancho`
+**Contraseña del admin:** definida en los GitHub Secrets / `.env` local del equipo — nunca se publica en el repo. Si la necesitás, pedísela a Operaciones por WhatsApp.
 
 ### 📊 Tablero de Control
 👉 **[Dashboard](https://oficinabarreal.github.io/rancho-raiz-zira/panel/)**
@@ -84,7 +84,9 @@ El equipo edita el Sheet y el sitio se actualiza solo. No hay que tocar código,
 Cada cambio en el Sheet dispara una actualización automática del sitio web. El sistema construye y publica la nueva versión en ~2 minutos.
 
 ### 🔒 Seguridad
-Los datos sensibles (contraseña de admin, URL del Sheet) no se exponen públicamente. El sitio es seguro.
+Los datos sensibles (credenciales, contraseña de admin, URL del Sheet, tokens de API) **no están en el repo**: viven en `.env` (gitignored) y en los GitHub Secrets. Ver `CREDENCIALES.example.md` para el listado de variables requeridas.
+
+Si encontrás un secret filtrado en un commit, avisanos abriendo un issue.
 
 ### 🖼️ Banner Animado
 Zira (la montañita) está viva en el sitio — saluda a los visitantes con animaciones SVG.
@@ -182,7 +184,7 @@ MIT — usá, modificá, compartí.
   <br>
   <sub>Gestionado con ❤️ por Operaciones, Zira y el equipo · 2026</sub>
   <br>
-  <sub>🔧 Última limpieza: 9 de junio 2026</sub>
+  <sub>🔧 Última limpieza: 28 de noviembre 2026 — secretos removidos, PII de terceros eliminada, credenciales movidas a entorno</sub>
   <br>
   <sub>💡 ¿Preguntas o colaboraciones? Abrí un issue o contactá directamente</sub>
 </div>
