@@ -27,7 +27,7 @@ El sitio tiene:
 ### 🔐 Panel de Administración Secreto
 👉 [Admin Panel](https://oficinabarreal.github.io/rancho-raiz-zira/admin/)
 
-**Contraseña: [definida en .env]**
+**Contraseña:** definida en `.env` / GitHub Secrets — nunca se publica en el repo.
 
 Cualquier persona del equipo puede entrar, ver los datos del sistema y administrar contenido.
 

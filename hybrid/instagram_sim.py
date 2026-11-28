@@ -67,7 +67,7 @@ def generar_datos_instagram() -> Dict[str, Any]:
         ("01/04", "Rancho Raíz • Posada de montaña • San Juan 🌄"),
         ("15/04", "Rancho Raíz • Posada de montaña • San Juan 🌄 • Próximamente: cabañas nuevas"),
         ("01/05", "Rancho Raíz • Posada & Cabañas • San Juan 🌄 • Reservas abiertas 🏡"),
-        ("15/05", "Rancho Raíz • Posada & Cabañas • San Juan 🌄 • Reservas:  +54 9 000 000-0000"),
+        ("15/05", "Rancho Raíz • Posada & Cabañas • San Juan 🌄 • Reservas: +54 9 000 000-0000"),
     ]
     HISTORIAL_BIO.clear()
     for f, b in bio_history:

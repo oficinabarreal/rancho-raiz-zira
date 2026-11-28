@@ -983,7 +983,7 @@ python simulators/integrador_publicidad.py --manual=6,11,19,8 --audio=RiverMedit
 ```
 
 > 💡 **Observación:** EMAIL_TO está hardcodeado solo a contacto@oficinabarreal.dev
-> con comentario "Agregar dueno, equipo cuando indique" (línea 46).
+> con comentario "Agregar al equipo cuando indique" (línea 46).
 
 ---
 

@@ -6,8 +6,8 @@ from typing import Dict, List, Any
 BASE = Path(__file__).resolve().parent / "crm_state"
 
 EQUIPO = {
-    "leo": {
-        "nombre": "el Propietario",
+    "dueno": {
+        "nombre": "Propietario",
         "rol": "Dueño / Finanzas",
         "email": "contacto@oficinabarreal.dev",
         "telefono": "",
@@ -17,10 +17,10 @@ EQUIPO = {
             "Decisiones de reposición y stock",
             "Visto bueno en contratos",
         ],
-        "tono": "directivo, paternal, confía en Operaciones para operaciones",
-        "alias": ["el Propietario", "el Propietario", "dueno"],
+        "tono": "directivo, paternal, confía en el equipo de operaciones",
+        "alias": ["dueno", "propietario"],
     },
-    "ayelen": {
+    "reservas": {
         "nombre": "Reservas",
         "rol": "Booking / Ventas",
         "email": "contacto@oficinabarreal.dev",
@@ -32,34 +32,34 @@ EQUIPO = {
             "Cobrar señas",
         ],
         "tono": "organizada, detallista, pasa la info y delega seguimiento",
-        "alias": ["Reservas", "Reservas", "Reservas"],
+        "alias": ["reservas", "ventas"],
     },
-    "diego": {
+    "operaciones": {
         "nombre": "Operaciones",
-        "rol": "Operaciones (vos)",
+        "rol": "Operaciones",
         "email": "contacto@oficinabarreal.dev",
         "telefono": "",
         "responsabilidades": [
             "Recibir e instalar huéspedes",
-            "Coordinar limpieza con Limpieza",
+            "Coordinar limpieza con el equipo de limpieza",
             "Resolver problemas en la casa",
             "Cobrar pagos en efectivo",
             "Mantener inventario y reposiciones",
             "Gestionar el gimnasio (pesas, etc.)",
         ],
         "tono": "resolutivo, reporta en el grupo, atento a detalles",
-        "alias": ["Operaciones", "Operaciones", "operaciones"],
+        "alias": ["operaciones"],
     },
-    "chiqui": {
+    "limpieza": {
         "nombre": "Limpieza",
-        "rol": "Limpieza",
+        "rol": "Limpieza / Housekeeping",
         "email": "",
         "telefono": "",
         "responsabilidades": [
             "Limpieza post-checkout",
             "Preparar la casa para nuevos huéspedes",
         ],
-        "alias": ["Limpieza"],
+        "alias": ["limpieza"],
     },
 }
 

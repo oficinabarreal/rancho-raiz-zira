@@ -60,5 +60,5 @@
   <!-- Texto -->
   <text x="400" y="70" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#10b981">ZIRA</text>
   <text x="400" y="92" font-family="system-ui, sans-serif" font-size="10" fill="#64748b" letter-spacing="3">CRM · RANCHO RAÍZ</text>
-  <text x="400" y="115" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">🏔️ Hola el Propietario, acá Zira</text>
+  <text x="400" y="115" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">🏔️ Hola, acá Zira</text>
 </svg>

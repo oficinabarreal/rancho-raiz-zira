@@ -43,7 +43,7 @@ LOGS_DIR = ASSETS_DIR / "logs"
 PUBLICIDAD_DIR = Path("/data/data/com.termux/files/home/publicidad")
 LAB_JS = PUBLICIDAD_DIR / "ranchocut" / "lab.js"
 REELS_DIR = Path.home() / "ranchoraiz_reels"
-EMAIL_TO = ["contacto@oficinabarreal.dev"]  # Temporal: solo pruebas. Agregar dueno, equipo cuando indique
+EMAIL_TO = ["contacto@oficinabarreal.dev"]  # Temporal: solo pruebas. Agregar destinatarios del equipo cuando indique
 
 # ── Tablas de contenido ─────────────────────────────────────────────
 TEMA_FOTOS: Dict[str, List[int]] = {

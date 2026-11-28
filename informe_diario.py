@@ -150,7 +150,7 @@ def enviar_informe():
     r = tg.send_message(informe[:4000])
     print(f"📱 Telegram: {'✅' if r.ok else '❌'}")
 
-    # 2. Email a el Propietario
+    # 2. Email al Propietario
     gmail = GmailConnector()
     r = gmail.send_message(
         "contacto@oficinabarreal.dev",

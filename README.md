@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/zira/zira-greeting-leo.svg" width="180" alt="Zira">
+  <img src="assets/zira/zira-greeting.svg" width="180" alt="Zira">
   <h1>🏔️ Rancho Raíz · Zira CRM</h1>
   <p><strong>Sistema de gestión inteligente para posada rural</strong></p>
   <p>
@@ -60,7 +60,7 @@ Cualquier cambio que hagan en el Google Sheets se refleja automáticamente en el
 | 🏷️ **Promociones** | Ofertas especiales |
 | ⚙️ **Config** | Teléfono, dirección, WhatsApp |
 
-**Contraseña del admin:** definida en los GitHub Secrets / `.env` local del equipo — nunca se publica en el repo. Si la necesitás, pedísela a Operaciones por WhatsApp.
+**Contraseña del admin:** definida en los GitHub Secrets / `.env` local del equipo — nunca se publica en el repo. Si la necesitás, pedísela al equipo por WhatsApp.
 
 ### 📊 Tablero de Control
 👉 **[Dashboard](https://oficinabarreal.github.io/rancho-raiz-zira/panel/)**
@@ -108,7 +108,7 @@ El link está en el panel de admin.
 | `promociones` | Ofertas especiales |
 
 ### Paso 3: ¡Listo!
-El sitio se actualiza solo en 30 minutos. Si querés que sea inmediato, avisale a Operaciones.
+El sitio se actualiza solo en 30 minutos. Si querés que sea inmediato, avisale al equipo.
 
 > ⚠️ **Importante:** No subir fotos con huéspedes. Solo paisajes, habitaciones vacías y espacios comunes.
 
@@ -182,7 +182,7 @@ MIT — usá, modificá, compartí.
 <div align="center">
   <sub>🏔️ <strong>Rancho Raíz</strong> · Evaristo Gomez 3511, Barreal, San Juan · Argentina</sub>
   <br>
-  <sub>Gestionado con ❤️ por Operaciones, Zira y el equipo · 2026</sub>
+  <sub>Gestionado con ❤️ por el equipo · 2026</sub>
   <br>
   <sub>🔧 Última limpieza: 28 de noviembre 2026 — secretos removidos, PII de terceros eliminada, credenciales movidas a entorno</sub>
   <br>

@@ -109,7 +109,7 @@ test("Pago - Pedro Rodríguez", "/webhook/pago", {
 
 # 6. Informe diario con email
 section("6. INFORME DIARIO + EMAIL")
-test("Informe + Email a el Propietario", "/webhook/informe", {
+test("Informe + Email al Propietario", "/webhook/informe", {
     "event_id": str(uuid.uuid4())[:8],
     "type": "informe_diario", "source": "cron", "data": {}
 })

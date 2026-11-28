@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Envía la factura de prueba de el Cliente como adjunto PDF.
+Envía la factura de prueba de un cliente como adjunto PDF.
 Usa mail_utils para abstraer el envío por Gmail API.
 """
 

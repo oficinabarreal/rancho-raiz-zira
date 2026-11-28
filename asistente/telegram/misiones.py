@@ -17,7 +17,7 @@ MISIONES = {
         "evaluacion": [
             "¿Zira entendió bien lo que pediste?",
             "¿El resultado te sirve o necesitás algo distinto?",
-            "¿Cómo explicarías esto a el Propietario o Reservas?"
+            "¿Cómo explicarías esto al Propietario o Reservas?"
         ]
     },
     "mision2": {

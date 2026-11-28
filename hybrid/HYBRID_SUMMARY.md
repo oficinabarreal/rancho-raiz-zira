@@ -27,7 +27,7 @@ Cliente → Servidor Híbrido (FastAPI :8081) → Gateway OpenClaw (:8082/8083) 
 | WhatsApp test | 5 | 5/5 |
 | Heladera - María García | 1 | 1/1 |
 | Pago - Pedro Rodríguez | 1 | 1/1 |
-| Informe + Email a el Propietario | 2 | 2/2 |
+| Informe + Email al Propietario | 2 | 2/2 |
 
 ## Archivos Clave
 

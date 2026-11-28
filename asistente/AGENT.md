@@ -62,7 +62,7 @@ asistente/
 Una vez iniciado el bot (`python -m asistente.telegram.telegram_bot`), los comandos disponibles son:
 
 - `/start` – Mensaje de bienvenida.
-- `/emails [consulta]` – Interpreta peticiones en lenguaje natural (ej: "dame el último no leído", "de el Contacto"). Acepta también queries crudos de Gmail. Si el modelo LLM (OpenCode Zen) no está disponible, recae a un parser heurístico.
+- `/emails [consulta]` – Interpreta peticiones en lenguaje natural (ej: "dame el último no leído", "de un contacto"). Acepta también queries crudos de Gmail. Si el modelo LLM (OpenCode Zen) no está disponible, recae a un parser heurístico.
 - `/status` – Muestra estado del sistema (token Gmail, ejemplos, etc.).
 
 ### Ejemplo: uso programático de Gmail

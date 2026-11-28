@@ -14,7 +14,7 @@ PROJECT_DIR = Path("/data/data/com.termux/files/home/Documents/Codex/2026-05-18/
 TOKEN_FILE = PROJECT_DIR / "crm_state" / ".google_token.json"
 DOWNLOAD = Path("/data/data/com.termux/files/home/storage/downloads")
 
-BANNER_URL = "https://raw.githubusercontent.com/oficinabarreal/rancho-raiz-zira/main/assets/zira/zira-greeting-leo.svg"
+BANNER_URL = "https://raw.githubusercontent.com/oficinabarreal/rancho-raiz-zira/main/assets/zira/zira-greeting.svg"
 GALLERY_URL = "https://oficinabarreal.github.io/rancho-raiz-zira/assets/zira/"
 
 def get_gmail_service():
