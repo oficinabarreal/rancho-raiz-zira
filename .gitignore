@@ -93,3 +93,6 @@ team/chats/
 simulaciones/chats/.webhook_url
 CREDENCIALES.md
 *.google_token.json
+
+# Estado de runtime de mensajería (turnos, leads, offsets, modos)
+mensajeria/state/
