@@ -1151,7 +1151,7 @@ es realista y bien estructurado.
 **CREDENCIALES.md** — Referencia central de credenciales:
 | Servicio | Token/ID | Estado |
 |----------|----------|--------|
-| Google OAuth | Proyecto `***REMOVED***`, Client ID y Secret documentados | ✅ |
+| Google OAuth | Cliente OAuth en `.env` (`GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET`) — ver `CREDENCIALES.example.md` | ✅ |
 | WhatsApp Cloud API | Token en .env, Phone ID en `.env` (`CRM_WHATSAPP_PHONE_ID`) | ⚠️ EXPIRED |
 | Instagram Graph API | Token en .env, User ID en `.env` (`CRM_INSTAGRAM_USER_ID`) | ✅ Vivo |
 | Kommo (CRM) | Subdomain + Token en .env | ✅ Configurado |
